@@ -339,3 +339,4 @@ app.listen(port, () => {
     console.log(`🌐 Server Listening on port ${port}`);
     console.log(`   Local URL: http://localhost:${port}`);
 });
+# pricelistproduct
