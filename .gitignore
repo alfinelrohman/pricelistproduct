@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Database
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+
+# Runtime uploads
+server/uploads/
+uploads/
+
+# Build
+dist/
+build/
+**/dist/
+**/build/
+
+# Logs
+*.log
+logs/
+
+# Archives
+*.zip
+*.tar
+*.gz
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Temporary
+*.tmp
+*.temp
